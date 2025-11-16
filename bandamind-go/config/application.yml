@@ -1,0 +1,9 @@
+server:
+  port: 8081
+datasource:
+  host: 127.0.0.1
+  port: 3306
+  database: gin
+  username: root
+  password: 239619
+  charset: utf8
